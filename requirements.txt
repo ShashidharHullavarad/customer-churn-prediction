@@ -1,0 +1,22 @@
+# Data Processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+xgboost
+imbalanced-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Model Interpretation
+shap
+
+# Dashboard
+streamlit
+
+# Utilities
+joblib
